@@ -17,8 +17,7 @@ st.markdown(
 prompt = st.chat_input("Ask AI anything...")
 
 if prompt:
-    st.write("You:", prompt)
-
+    st.markdown(f'**You:** <span style="color: #77DD77; font-weight: bold;">{prompt}</span>', unsafe_allow_html=True)
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
         contents=prompt
